@@ -4,7 +4,7 @@ package Modelos;
 import javax.swing.JOptionPane;
 
 public class Sistema_Notas {
-    static final int CANTIDAD = 10;
+    static final int CANTIDAD = 120;
     
     public static void ingresarNotas(double []notas, String [] nombres){
         for (int i=0; i < CANTIDAD; i++){

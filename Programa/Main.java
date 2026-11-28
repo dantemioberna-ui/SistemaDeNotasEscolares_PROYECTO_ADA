@@ -3,8 +3,8 @@ package Programa;
 import Modelos.Sistema_Notas;
 public class Main {
     public static void main(String[] args) {
-        double [] notas = new double[10];
-        String [] nombres = new String[10];
+        double [] notas = new double[120];
+        String [] nombres = new String[120];
         
         System.out.println("======= SISTEMA DE NOTAS ESCOLARES ========");
         
